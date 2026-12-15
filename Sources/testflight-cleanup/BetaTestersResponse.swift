@@ -20,7 +20,7 @@ struct AppDevices: Codable {
 
 struct Attributes: Codable {
     let lastName: String?
-    let firstName: String
+    let firstName: String?
     let inviteType: String
     let state: BetaTesterState
     let appDevices: [AppDevices]
